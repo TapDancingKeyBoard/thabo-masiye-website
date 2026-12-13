@@ -245,6 +245,11 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);ba
 textarea{min-height:120px;resize:vertical}
 .form-note{font-size:.8rem;color:var(--muted);margin-top:12px}
 .success{display:none;text-align:center;padding:40px 10px}
+.success:focus{outline:none}
+.form-error{margin-top:12px;padding:10px 14px;border-left:3px solid var(--burgundy);background:var(--cream);color:var(--burgundy);font-size:.9rem}
+.form-error[hidden]{display:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button[disabled]{opacity:.7;cursor:wait}
 
 /* footer */
 footer.site{background:var(--burgundy-900);color:#CDB3BB;padding:64px 0 30px;font-size:.92rem}
