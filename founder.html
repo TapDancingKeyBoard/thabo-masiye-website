@@ -12,6 +12,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>document.documentElement.classList.remove('no-js')</script>
 </head>
@@ -19,8 +21,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap nav">
-    <!-- LOGO PLACEHOLDER: replace this text wordmark with the approved MentorLink logo -->
-    <a href="index.html" class="brand" aria-label="MentorLink home"><span class="name">Mentor<span>Link</span></span><span class="tag">Build. Position. Grow.</span></a>
+    <a href="index.html" class="brand"><img src="assets/img/mentorlink-logo.png" width="660" height="163" alt="MentorLink home. Build. Position. Grow."></a>
     <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">&#9776;</button>
     <ul id="site-menu">
       <li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">About Us</a></li><li><a href="services.html">Our Services</a></li><li><a href="work.html">Our Work</a></li><li><a href="speaking.html">Speaking &amp; Training</a></li><li><a href="insights.html">Insights</a></li><li><a href="contact.html">Contact Us</a></li>
@@ -62,8 +63,8 @@
 <section>
   <div class="wrap">
     <div class="section-head center reveal"><span class="eyebrow">Professional Journey</span><h2 class="title">Experience That Bridges Business and Development</h2></div>
-    <!-- Logo placeholders: add each organisation's approved logo in .logo-ph -->
-    <div class="journey"><div class="job reveal"><div class="logo-ph">Logo to come</div><div><h3>United Nations Development Programme (UNDP)</h3><div class="sub">Supplier Development &amp; Enterprise Development</div><p>Business diagnostics, enterprise growth strategies, supplier readiness, operational improvement and leadership of enterprise development initiatives.</p></div></div><div class="job reveal"><div class="logo-ph">Logo to come</div><div><h3>PricewaterhouseCoopers (PwC)</h3><div class="sub">Financial Audit &amp; Corporate Experience</div><p>Financial audit, internal controls, risk assessment and exposure to corporate governance and commercial business environments.</p></div></div><div class="job reveal"><div class="logo-ph">Logo to come</div><div><h3>Graça Machel Trust</h3><div class="sub">Women Creating Wealth Programme</div><p>Business coaching and enterprise growth support for women entrepreneurs, with an emphasis on business sustainability and competitiveness.</p></div></div><div class="job reveal"><div class="logo-ph">Logo to come</div><div><h3>Standard Chartered Women in Tech</h3><div class="sub">Innovation &amp; Entrepreneurship Mentorship</div><p>Supporting technology-enabled businesses through mentorship, business model development and investment readiness.</p></div></div><div class="job reveal"><div class="logo-ph">Logo to come</div><div><h3>African Union, Go-Gal Innovation Initiative</h3><div class="sub">Innovation &amp; Business Mentorship</div><p>Mentoring emerging African innovators and supporting the development of commercially viable business solutions.</p></div></div><div class="job reveal"><div class="logo-ph">Logo to come</div><div><h3>U.S. Embassy Zambia</h3><div class="sub">Entrepreneurship &amp; Leadership Development</div><p>Curriculum development and facilitating enterprise development workshops, market positioning, business pitching, market access and youth leadership initiatives.</p></div></div><div class="job reveal"><div class="logo-ph">Logo to come</div><div><h3>Government of the Republic of Zambia</h3><div class="sub">Economic Policy &amp; MSME Development</div><p>Experience in economic analysis, MSME policy formulation and enterprise development within government institutions.</p></div></div><div class="job reveal"><div class="logo-ph">Logo to come</div><div><h3>TechGirls, U.S. Department of State Initiative</h3><div class="sub">Leadership &amp; Technology Ecosystem Development</div><p>Local programme coordination, youth engagement, mentorship and supporting leadership development among emerging female technology leaders.</p></div></div></div>
+    <!-- Logo placeholders: add <div class="logo-ph"> with the approved logo as the first child of each .job -->
+    <div class="journey"><div class="job reveal"><div><h3>United Nations Development Programme (UNDP)</h3><div class="sub">Supplier Development &amp; Enterprise Development</div><p>Business diagnostics, enterprise growth strategies, supplier readiness, operational improvement and leadership of enterprise development initiatives.</p></div></div><div class="job reveal"><div><h3>PricewaterhouseCoopers (PwC)</h3><div class="sub">Financial Audit &amp; Corporate Experience</div><p>Financial audit, internal controls, risk assessment and exposure to corporate governance and commercial business environments.</p></div></div><div class="job reveal"><div><h3>Graça Machel Trust</h3><div class="sub">Women Creating Wealth Programme</div><p>Business coaching and enterprise growth support for women entrepreneurs, with an emphasis on business sustainability and competitiveness.</p></div></div><div class="job reveal"><div><h3>Standard Chartered Women in Tech</h3><div class="sub">Innovation &amp; Entrepreneurship Mentorship</div><p>Supporting technology-enabled businesses through mentorship, business model development and investment readiness.</p></div></div><div class="job reveal"><div><h3>African Union, Go-Gal Innovation Initiative</h3><div class="sub">Innovation &amp; Business Mentorship</div><p>Mentoring emerging African innovators and supporting the development of commercially viable business solutions.</p></div></div><div class="job reveal"><div><h3>U.S. Embassy Zambia</h3><div class="sub">Entrepreneurship &amp; Leadership Development</div><p>Curriculum development and facilitating enterprise development workshops, market positioning, business pitching, market access and youth leadership initiatives.</p></div></div><div class="job reveal"><div><h3>Government of the Republic of Zambia</h3><div class="sub">Economic Policy &amp; MSME Development</div><p>Experience in economic analysis, MSME policy formulation and enterprise development within government institutions.</p></div></div><div class="job reveal"><div><h3>TechGirls, U.S. Department of State Initiative</h3><div class="sub">Leadership &amp; Technology Ecosystem Development</div><p>Local programme coordination, youth engagement, mentorship and supporting leadership development among emerging female technology leaders.</p></div></div></div>
   </div>
 </section>
 
@@ -92,30 +93,35 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a href="index.html" class="brand"><span class="name">Mentor<span style="color:var(--gold)">Link</span></span><span class="tag">Build. Position. Grow.</span></a>
-        <p style="margin-top:1rem">A Zambia-based business advisory and consulting firm strengthening enterprises, driving innovation and unlocking sustainable growth.</p>
+        <a href="index.html" class="brand"><img src="assets/img/mentorlink-logo-light.png" width="660" height="163" alt="MentorLink home. Build. Position. Grow."></a>
+        <p class="foot-name">MentorLink Advisory Limited</p>
+        <p>Business Advisory &amp; Consulting<br>Lusaka, Zambia</p>
       </div>
       <div>
-        <h4>Explore</h4>
+        <h4>Quick links</h4>
         <ul>
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Us</a></li>
-          <li><a href="founder.html">Our Founder</a></li>
           <li><a href="services.html">Our Services</a></li>
           <li><a href="work.html">Our Work</a></li>
           <li><a href="speaking.html">Speaking &amp; Training</a></li>
           <li><a href="insights.html">Insights</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
       <div>
-        <h4>Connect</h4>
+        <h4>Contact</h4>
         <ul>
-          <li><a href="contact.html">Work With Us</a></li>
-          <li><a href="contact.html#enquiry">Partnership Opportunities</a></li>
+          <li><a href="tel:+260969880384">+260 969 880 384</a></li>
+          <li><a href="mailto:thabo@mentorlinkadvisory.com">thabo@mentorlinkadvisory.com</a></li>
+          <li><a href="booking.html">Book a Session</a></li>
+          <li><a href="founder.html">Our Founder</a></li>
+          <li><a href="contact.html?type=partnership#enquiry">Partnership Opportunities</a></li>
         </ul>
-        <div class="ph">Content to come: contact details and social media links (client to supply footer &amp; social media section).</div>
+        <!-- SOCIAL: add the founder's LinkedIn and company links here once supplied. Privacy and terms links go here once approved. -->
       </div>
     </div>
-    <div class="foot-bottom"><span>© 2026 MentorLink · Lusaka, Zambia</span><span>Founded by Thabo Joy Masiye</span></div>
+    <div class="foot-bottom"><span>© <span class="year">2026</span> MentorLink Advisory Limited. All rights reserved.</span><span>Build. Position. Grow.</span></div>
   </div>
 </footer>
 <script src="assets/js/main.js"></script>
