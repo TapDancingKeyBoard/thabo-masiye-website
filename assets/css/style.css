@@ -294,6 +294,10 @@ footer.site a:hover{color:var(--gold-light)}
 }
 
 /* responsive */
+@media (max-width:1280px){
+  /* keep banner text clear of the inset frame */
+  .page-hero .wrap,.cta-band .wrap{padding:0 48px}
+}
 @media (max-width:1080px){
   .nav ul{gap:14px}
   .nav ul a{font-size:.66rem;letter-spacing:.08em}
