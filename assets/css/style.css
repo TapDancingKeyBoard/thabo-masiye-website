@@ -272,8 +272,8 @@ button[disabled]{opacity:.7;cursor:wait}
 /* footer */
 footer.site{background:var(--burgundy-900);color:#CDB3BB;padding:64px 0 30px;font-size:.92rem}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
-/* the logo's black and burgundy lettering needs a light panel on the dark footer */
-footer.site .brand{display:inline-block;background:var(--card);padding:14px 18px;margin-bottom:1.2rem}
+footer.site .brand{display:inline-block;margin-bottom:1.2rem}
+footer.site .brand img{height:60px}
 footer.site .foot-name{color:var(--white);font-weight:500}
 footer.site h4{color:var(--gold-light);font-family:var(--sans);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:1rem}
 footer.site ul{list-style:none;display:grid;gap:8px}
