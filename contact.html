@@ -36,21 +36,25 @@
     <div>
       <div class="placeholder reveal"><span class="badge">Content to come</span><h2>Contact Details &amp; Partnership Opportunities</h2><p>Contact details, office location and partnership information will be added here once the client supplies the content.</p></div>
     </div>
-    <form class="enquiry reveal" id="enquiry" novalidate>
+    <!-- FORMSPREE: replace YOUR_FORM_ID with the form ID from formspree.io (Forms > Integration), e.g. https://formspree.io/f/xyzabcde -->
+    <form class="enquiry reveal" id="enquiry" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
       <div id="formBody">
+        <input type="hidden" name="_subject" value="New website enquiry (MentorLink)">
+        <div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="_gotcha" tabindex="-1" autocomplete="off"></div>
         <h2 class="title" style="font-size:1.6rem">Send an enquiry</h2>
         <div class="field"><label for="topic">How can we help?</label><select id="topic" name="topic"><option value="consultation">General consultation</option><option value="proposal">Request a proposal</option><option value="partnership">Partnership opportunity</option><option value="speaking">Speaking or training engagement</option><option value="diagnostics">Business Diagnostics &amp; Growth Strategy</option><option value="supplier-development">Supplier Development &amp; Market Access</option><option value="market-positioning">Market Positioning &amp; Pitch Development</option><option value="innovation">Innovation &amp; Business Development</option><option value="coaching">Strategic Coaching &amp; Mentorship</option><option value="capacity-building">Enterprise Development &amp; Capacity Building</option></select></div>
         <div class="row">
-          <div class="field"><label for="name">Full name</label><input id="name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="name">Full name *</label><input id="name" name="name" required autocomplete="name"></div>
           <div class="field"><label for="org">Organisation</label><input id="org" name="org" autocomplete="organization"></div>
         </div>
         <div class="row">
-          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
           <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
         </div>
-        <div class="field"><label for="msg">Message</label><textarea id="msg" name="msg" placeholder="Tell us about your business, programme or event..."></textarea></div>
-        <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">Send enquiry &rarr;</button>
-        <p class="form-note">Sample form for review. It will be connected to MentorLink's inbox before launch.</p>
+        <div class="field"><label for="msg">Message *</label><textarea id="msg" name="message" required placeholder="Tell us about your business, programme or event..."></textarea></div>
+        <button class="btn btn-primary" type="submit" id="sendBtn" style="width:100%;justify-content:center">Send enquiry &rarr;</button>
+        <p class="form-error" id="formError" role="alert" hidden></p>
+        <p class="form-note">Fields marked * are required. We only use your details to reply to your enquiry.</p>
       </div>
       <div class="success" id="success" role="status" aria-live="polite"><h2 class="title" style="font-size:1.8rem">Thank you.</h2><p style="color:var(--muted);margin:0 auto">Your enquiry has been received. We will be in touch soon.</p></div>
     </form>
