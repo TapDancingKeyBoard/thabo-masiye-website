@@ -6,6 +6,7 @@
 .book-steps p{color:var(--muted)}
 .book-contact{margin-top:1.4rem;color:var(--muted)}
 .book-contact a,#request .note a,.book-error a{color:var(--burgundy);text-decoration:underline;text-underline-offset:3px}
+.booking-form{background:var(--card);border:1px solid var(--line);padding:34px;box-shadow:var(--shadow)}
 #bookingForm fieldset{border:0;min-width:0;margin-bottom:12px}
 #bookingForm legend{font-family:var(--serif);font-size:1.15rem;color:var(--burgundy);margin-bottom:8px}
 #bookingForm fieldset .form-note{margin:-6px 0 16px}
@@ -20,4 +21,4 @@
 #bookingSuccess p{color:var(--muted);margin:0 auto}
 #bookingSuccess:focus{outline:none}
 #calendarFrame iframe{display:block;width:100%;height:760px;border:1px solid var(--line);background:var(--card)}
-@media (max-width:640px){#calendarFrame iframe{height:900px}}
+@media (max-width:640px){.booking-form{padding:22px}#calendarFrame iframe{height:900px}}

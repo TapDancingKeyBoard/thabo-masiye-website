@@ -12,6 +12,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>document.documentElement.classList.remove('no-js')</script>
 </head>
@@ -19,8 +21,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap nav">
-    <!-- LOGO PLACEHOLDER: replace this text wordmark with the approved MentorLink logo -->
-    <a href="index.html" class="brand" aria-label="MentorLink home"><span class="name">Mentor<span>Link</span></span><span class="tag">Build. Position. Grow.</span></a>
+    <a href="index.html" class="brand"><img src="assets/img/mentorlink-logo.png" width="660" height="163" alt="MentorLink home. Build. Position. Grow."></a>
     <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">&#9776;</button>
     <ul id="site-menu">
       <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Our Services</a></li><li><a href="work.html">Our Work</a></li><li><a href="speaking.html">Speaking &amp; Training</a></li><li><a href="insights.html">Insights</a></li><li><a href="contact.html" aria-current="page">Contact Us</a></li>
@@ -30,29 +31,38 @@
 </header>
 <main id="main">
 
-<section class="page-hero"><div class="wrap"><span class="eyebrow">Contact Us &amp; Partnership Opportunities</span><h1>Let's Build Something That Matters.</h1><p>Your next opportunity begins with a conversation.</p></div></section>
+<section class="page-hero"><div class="wrap"><span class="eyebrow">Contact Us &amp; Partnership Opportunities</span><h1>Let's Build Something That Matters.</h1><p>Whether you are an entrepreneur ready to grow, a corporation developing competitive suppliers or an institution investing in enterprise development, we welcome the opportunity to work with you.</p></div></section>
+
 <section>
   <div class="wrap split">
     <div>
-      <div class="placeholder reveal"><span class="badge">Content to come</span><h2>Contact Details &amp; Partnership Opportunities</h2><p>Contact details, office location and partnership information will be added here once the client supplies the content.</p></div>
-    </div>
-    <form class="enquiry reveal" id="enquiry" novalidate>
-      <div id="formBody">
-        <h2 class="title" style="font-size:1.6rem">Send an enquiry</h2>
-        <div class="field"><label for="topic">How can we help?</label><select id="topic" name="topic"><option value="consultation">General consultation</option><option value="proposal">Request a proposal</option><option value="partnership">Partnership opportunity</option><option value="speaking">Speaking or training engagement</option><option value="diagnostics">Business Diagnostics &amp; Growth Strategy</option><option value="supplier-development">Supplier Development &amp; Market Access</option><option value="market-positioning">Market Positioning &amp; Pitch Development</option><option value="innovation">Innovation &amp; Business Development</option><option value="coaching">Strategic Coaching &amp; Mentorship</option><option value="capacity-building">Enterprise Development &amp; Capacity Building</option></select></div>
-        <div class="row">
-          <div class="field"><label for="name">Full name</label><input id="name" name="name" required autocomplete="name"></div>
-          <div class="field"><label for="org">Organisation</label><input id="org" name="org" autocomplete="organization"></div>
-        </div>
-        <div class="row">
-          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
-          <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
-        </div>
-        <div class="field"><label for="msg">Message</label><textarea id="msg" name="msg" placeholder="Tell us about your business, programme or event..."></textarea></div>
-        <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">Send enquiry &rarr;</button>
-        <p class="form-note">Sample form for review. It will be connected to MentorLink's inbox before launch.</p>
+      <div class="reveal"><span class="eyebrow">Partnerships</span><h2 class="title">Partner with MentorLink</h2><div class="rule"></div>
+        <div class="prose"><p>We welcome collaboration with corporations, development organisations, government institutions, business associations, innovation hubs and accelerators to design and deliver enterprise development, supplier readiness, innovation and capacity-building initiatives.</p><p>Tell us what you want to achieve. Let's explore how we can create lasting value together.</p></div>
       </div>
-      <div class="success" id="success" role="status" aria-live="polite"><h2 class="title" style="font-size:1.8rem">Thank you.</h2><p style="color:var(--muted);margin:0 auto">Your enquiry has been received. We will be in touch soon.</p></div>
+      <address class="contact-card reveal"><h2>Business contact details</h2>
+        <p><strong>MentorLink Advisory Limited</strong><br>Lusaka, Zambia</p>
+        <dl><dt>Phone</dt><dd><a href="tel:+260969880384">+260 969 880 384</a></dd><dt>Email</dt><dd><a href="mailto:thabo@mentorlinkadvisory.com">thabo@mentorlinkadvisory.com</a></dd><dt>Website</dt><dd><a href="https://www.mentorlinkadvisory.com">www.mentorlinkadvisory.com</a></dd></dl>
+      </address>
+    </div>
+    <!-- FORMSPREE: replace YOUR_FORM_ID in contact.html and speaking.html with the form ID from formspree.io (Forms > Integration) -->
+    <form class="enquiry reveal" id="enquiry" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-subject="New website enquiry" data-subject-field="enquiry_type">
+      <div class="form-body">
+        <input type="hidden" name="_subject" value="New website enquiry">
+        <input type="hidden" name="request" value="">
+        <div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+        <h2 class="title">Send an enquiry</h2>
+        <div class="row"><div class="field"><label for="name">Full name *</label><input id="name" name="name" type="text" required autocomplete="name"></div><div class="field"><label for="organisation">Organisation (optional)</label><input id="organisation" name="organisation" type="text" autocomplete="organization"></div></div>
+        <div class="row"><div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div><div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div></div>
+        <div class="field"><label for="location">Country / city *</label><input id="location" name="location" type="text" required></div>
+        <div class="field"><label for="enquiry_type">Type of enquiry *</label><select id="enquiry_type" name="enquiry_type" required><option value="">Please select</option><option value="Business diagnostics &amp; growth strategy" data-key="diagnostics">Business diagnostics &amp; growth strategy</option><option value="Supplier development &amp; market access" data-key="supplier-development">Supplier development &amp; market access</option><option value="Market positioning &amp; pitch development" data-key="market-positioning">Market positioning &amp; pitch development</option><option value="Innovation &amp; business development" data-key="innovation">Innovation &amp; business development</option><option value="Strategic coaching &amp; mentorship" data-key="coaching">Strategic coaching &amp; mentorship</option><option value="Enterprise development &amp; capacity building" data-key="capacity-building">Enterprise development &amp; capacity building</option><option value="Speaking &amp; training" data-key="speaking">Speaking &amp; training</option><option value="Partnerships" data-key="partnership">Partnerships</option><option value="Other" data-key="other">Other</option></select></div>
+        <div class="field"><label for="description">Brief description *</label><textarea id="description" name="description" required placeholder="Tell us about your business, programme or event"></textarea></div>
+        <div class="field"><label for="timeframe">Preferred timeframe *</label><input id="timeframe" name="timeframe" type="text" required placeholder="e.g. within the next month"></div>
+        <div class="field consent"><input id="consent" name="consent" type="checkbox" value="Yes" required><label for="consent">I give MentorLink permission to contact me about this enquiry. *</label></div>
+        <button class="btn btn-primary" type="submit">Send enquiry &rarr;</button>
+        <p class="form-error" role="alert" hidden></p>
+        <p class="form-note">Fields marked * are required. We only use your details to reply to your enquiry.</p>
+      </div>
+      <div class="success" role="status"><h2 class="title">Thank you for contacting MentorLink.</h2><p>Your enquiry has been received. We look forward to connecting with you.</p></div>
     </form>
   </div>
 </section>
@@ -62,30 +72,35 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a href="index.html" class="brand"><span class="name">Mentor<span style="color:var(--gold)">Link</span></span><span class="tag">Build. Position. Grow.</span></a>
-        <p style="margin-top:1rem">A Zambia-based business advisory and consulting firm strengthening enterprises, driving innovation and unlocking sustainable growth.</p>
+        <a href="index.html" class="brand"><img src="assets/img/mentorlink-logo.png" width="660" height="163" alt="MentorLink home. Build. Position. Grow."></a>
+        <p class="foot-name">MentorLink Advisory Limited</p>
+        <p>Business Advisory &amp; Consulting<br>Lusaka, Zambia</p>
       </div>
       <div>
-        <h4>Explore</h4>
+        <h4>Quick links</h4>
         <ul>
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Us</a></li>
-          <li><a href="founder.html">Our Founder</a></li>
           <li><a href="services.html">Our Services</a></li>
           <li><a href="work.html">Our Work</a></li>
           <li><a href="speaking.html">Speaking &amp; Training</a></li>
           <li><a href="insights.html">Insights</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
       <div>
-        <h4>Connect</h4>
+        <h4>Contact</h4>
         <ul>
-          <li><a href="contact.html">Work With Us</a></li>
-          <li><a href="contact.html#enquiry">Partnership Opportunities</a></li>
+          <li><a href="tel:+260969880384">+260 969 880 384</a></li>
+          <li><a href="mailto:thabo@mentorlinkadvisory.com">thabo@mentorlinkadvisory.com</a></li>
+          <li><a href="booking.html">Book a Session</a></li>
+          <li><a href="founder.html">Our Founder</a></li>
+          <li><a href="contact.html?type=partnership#enquiry">Partnership Opportunities</a></li>
         </ul>
-        <div class="ph">Content to come: contact details and social media links (client to supply footer &amp; social media section).</div>
+        <!-- SOCIAL: add the founder's LinkedIn and company links here once supplied. Privacy and terms links go here once approved. -->
       </div>
     </div>
-    <div class="foot-bottom"><span>© 2026 MentorLink · Lusaka, Zambia</span><span>Founded by Thabo Joy Masiye</span></div>
+    <div class="foot-bottom"><span>© <span class="year">2026</span> MentorLink Advisory Limited. All rights reserved.</span><span>Build. Position. Grow.</span></div>
   </div>
 </footer>
 <script src="assets/js/main.js"></script>
