@@ -23,6 +23,8 @@ Both forms post to Formspree. Replace `YOUR_FORM_ID` in `contact.html` and `spea
 ## Booking page
 Put the Formspree ID in `booking.html`, or paste a calendar embed link into `data-booking-url` to replace the request form with live booking. Styles and behaviour are in `assets/css/booking.css` and `assets/js/booking.js`.
 
+The "Book on WhatsApp" button is hidden until `data-whatsapp` in `booking.html` holds the number Thabo confirms.
+
 ## Still to do
 - Test real delivery of both forms once the Formspree ID is in.
 - Publish the transformation stories, launch article and bootcamp entry once Thabo approves them.

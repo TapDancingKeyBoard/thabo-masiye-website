@@ -4,6 +4,9 @@
 .book-steps li::before{content:counter(book);grid-row:span 2;font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.1;color:var(--gold-ink)}
 .book-steps h3{font-size:1.2rem;margin-bottom:.3rem}
 .book-steps p{color:var(--muted)}
+.whatsapp{margin-top:1.4rem}
+.whatsapp[hidden]{display:none}
+.whatsapp svg{width:22px;height:22px;fill:#25D366;flex:none}
 .book-contact{margin-top:1.4rem;color:var(--muted)}
 .book-contact a,#request .note a,.book-error a{color:var(--burgundy);text-decoration:underline;text-underline-offset:3px}
 .booking-form{background:var(--card);border:1px solid var(--line);padding:34px;box-shadow:var(--shadow)}

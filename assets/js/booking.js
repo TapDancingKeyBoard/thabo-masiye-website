@@ -3,6 +3,15 @@
   var section=document.getElementById('request');
   if(!section) return;
 
+  // WhatsApp button: shown only once a number is set
+  var wa=(section.getAttribute('data-whatsapp')||'').replace(/\D/g,'');
+  if(wa){
+    section.querySelectorAll('.whatsapp').forEach(function(a){
+      a.href='https://wa.me/'+wa+'?text='+encodeURIComponent('Hello MentorLink, I would like to book a session.');
+      a.hidden=false;
+    });
+  }
+
   var url=(section.getAttribute('data-booking-url')||'').trim();
   if(/^https:\/\//i.test(url)){
     var frame=document.createElement('iframe');
