@@ -13,6 +13,7 @@ Static multi-page website for **MentorLink** (Business Advisory & Consulting), f
 | `speaking.html` | Speaking & Training | Placeholder, content to come |
 | `insights.html` | Insights & Resources | Placeholder, content to come |
 | `contact.html` | Contact Us & Partnerships | Placeholder + sample enquiry form |
+| `booking.html` | Book a Session | Request form, or live calendar once a link is set |
 
 Shared styles live in `assets/css/style.css`, behaviour in `assets/js/main.js`, images in `assets/img/`.
 
@@ -21,3 +22,4 @@ Shared styles live in `assets/css/style.css`, behaviour in `assets/js/main.js`, 
 - Swap affiliation names for approved logos (home page logo banner, founder page journey).
 - Add footer contact details and social links.
 - Connect the enquiry form to MentorLink's inbox (see `TODO` in `assets/js/main.js`).
+- Booking page: put the Formspree ID in `booking.html`, or paste a calendar embed link into `data-booking-url` to replace the request form with live booking. Styles and behaviour are in `assets/css/booking.css` and `assets/js/booking.js`.
