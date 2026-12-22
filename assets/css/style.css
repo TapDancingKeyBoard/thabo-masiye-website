@@ -164,7 +164,7 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(248,243,236,.94);ba
 /* logo banner / affiliations */
 .logo-banner{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:2.4rem}
 .logo-slot{flex:0 1 calc(20% - 13px);border:1px solid var(--line);border-radius:var(--radius);min-height:96px;display:grid;place-items:center;text-align:center;padding:14px;font-family:var(--serif);color:var(--burgundy);font-size:1.02rem;background:var(--card)}
-.logo-slot img{max-height:84px;max-width:100%;width:auto}
+.logo-slot img{max-height:84px;max-width:100%;width:auto;height:auto}
 .note{font-size:.85rem;color:var(--muted);margin-top:1.2rem;font-style:italic}
 p.center,.note.center{margin-left:auto;margin-right:auto;text-align:center}
 
